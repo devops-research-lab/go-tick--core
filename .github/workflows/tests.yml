@@ -14,7 +14,7 @@ jobs:
     - name: Run tests
       run: go test ./... -v -coverprofile=coverage.txt -covermode=atomic -shuffle=on -timeout 120s
     - name: Upload results to Codecov
-      uses: codecov/codecov-action@v4
+      uses: codecov/codecov-action@v7
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
 'on':
